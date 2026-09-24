@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="How Miracle Akintunde runs projects: steps, pricing and payment, what clients provide, data handling and handover.">
+<style>html{color-scheme:light}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Working With Miracle</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87,500;87,700;87,800&family=Literata:opsz,wght@7..72,400;7..72,600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{
+  --paper:#F3F5F9;--surface:#FFFFFF;--ink:#141B2B;--muted:#556074;--line:#D8DEE8;
+  --accent:#1F4FD1;--accent-soft:#E6ECFB;--gate:#0B7A63;--gate-soft:#E3F3EE;
+  --seg1:#1F4FD1;--seg2:#3F66D8;--seg3:#C7D5F5;--seg1-ink:#FFFFFF;--seg2-ink:#FFFFFF;--seg3-ink:#141B2B;
+  --display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --body:"Literata",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#0E131C;--surface:#151C29;--ink:#E7EBF2;--muted:#9AA5B8;--line:#27324A;
+    --accent:#86A3FF;--accent-soft:#1B2640;--gate:#43C8A6;--gate-soft:#12302A;
+    --seg1:#86A3FF;--seg2:#6B8AE6;--seg3:#2C3E70;--seg1-ink:#0E131C;--seg2-ink:#0E131C;--seg3-ink:#E7EBF2;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#0E131C;--surface:#151C29;--ink:#E7EBF2;--muted:#9AA5B8;--line:#27324A;
+  --accent:#86A3FF;--accent-soft:#1B2640;--gate:#43C8A6;--gate-soft:#12302A;
+  --seg1:#86A3FF;--seg2:#6B8AE6;--seg3:#2C3E70;--seg1-ink:#0E131C;--seg2-ink:#0E131C;--seg3-ink:#E7EBF2;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;padding-inline:20px;padding-block:40px 64px}
+.wrap{max-width:740px;margin:0 auto;display:flex;flex-direction:column;gap:56px}
+h1,h2,h3{font-family:var(--display);font-stretch:87%;text-wrap:balance;margin:0;line-height:1.15}
+h1{font-size:clamp(34px,6vw,50px);font-weight:800;letter-spacing:-0.01em}
+h2{font-size:26px;font-weight:700}
+h3{font-size:18px;font-weight:700}
+p{margin:0;max-width:65ch}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.section{display:flex;flex-direction:column;gap:18px}
+.lede{font-size:19px;color:var(--ink)}
+.muted{color:var(--muted)}
+header{display:flex;flex-direction:column;gap:14px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.who{font-family:var(--display);font-stretch:87%;font-weight:500;font-size:17px;color:var(--muted)}
+
+/* process */
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+ol.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+ol.steps li:last-child{border-bottom:1px solid var(--line)}
+.num{font-family:var(--mono);font-size:14px;color:var(--accent);padding-top:3px}
+.step-body{display:flex;flex-direction:column;gap:6px}
+.tag{display:inline-block;font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin-left:8px;vertical-align:2px;white-space:nowrap}
+.gate{display:flex;gap:10px;align-items:flex-start;margin-top:6px;padding:10px 12px;border-radius:8px;background:var(--gate-soft);color:var(--ink);font-size:15.5px}
+.gate strong{color:var(--gate);font-family:var(--display);font-stretch:87%;letter-spacing:.02em}
+.gate svg{flex:none;margin-top:3px}
+
+/* payments */
+.sched{display:flex;flex-direction:column;gap:18px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.sched-row{display:flex;flex-direction:column;gap:8px}
+.sched-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--display);font-stretch:87%;font-weight:700;font-size:16px}
+.sched-head span:last-child{font-family:var(--mono);font-weight:500;font-size:12.5px;color:var(--muted)}
+.bar{display:flex;width:100%;height:34px;border-radius:6px;overflow:hidden;gap:2px}
+.seg{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:12.5px;font-variant-numeric:tabular-nums;min-width:0;padding-inline:4px;text-align:center}
+.seg.s1{background:var(--seg1);color:var(--seg1-ink)}.seg.s2{background:var(--seg2);color:var(--seg2-ink)}.seg.s3{background:var(--seg3);color:var(--seg3-ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px;color:var(--muted)}
+ul.plain{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:8px;max-width:65ch}
+
+/* requests table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:15.5px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--display);font-stretch:87%;font-size:14px;letter-spacing:.03em;color:var(--muted);font-weight:700}
+td:first-child{font-family:var(--display);font-stretch:87%;font-weight:700;white-space:nowrap}
+
+/* questions */
+.qbox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:14px}
+.qbox ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button{font-family:var(--display);font-stretch:87%;font-weight:700;font-size:15px;border:1px solid var(--accent);background:var(--accent);color:var(--surface);padding:9px 16px;border-radius:8px;cursor:pointer}
+button.ghost{background:transparent;color:var(--accent)}
+.status{font-family:var(--mono);font-size:12.5px;color:var(--gate)}
+
+/* contact */
+.contact{display:flex;flex-direction:column;gap:12px;padding-top:28px;border-top:1px solid var(--line)}
+.contact-line{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.addr{font-family:var(--mono);font-size:15px;user-select:all;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+footer{font-size:14px;color:var(--muted)}
+@media (max-width:480px){body{font-size:16px}ol.steps li{grid-template-columns:32px 1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Client guide</span>
+  <h1>Working with Miracle</h1>
+  <p class="who">Miracle Akintunde · Business Technology &amp; Automation Specialist · Lagos, Nigeria</p>
+  <p class="lede">This page explains how a project with me runs: the steps, what I'll need from you, how pricing and payment work, and what happens after handover. Everything here is confirmed in writing in your proposal and agreement.</p>
+</header>
+
+<section class="section" aria-labelledby="how">
+  <span class="eyebrow">The process</span>
+  <h2 id="how">How a project runs</h2>
+  <p class="muted">Every project follows the same steps, so you always know where we are and what comes next.</p>
+  <ol class="steps">
+    <li><span class="num">01</span><div class="step-body"><h3>Intro call <span class="tag">free · 30 min</span></h3><p>We talk about what's slowing your business down and whether I'm the right person to help. The questions further down this page help you get the most from it.</p></div></li>
+    <li><span class="num">02</span><div class="step-body"><h3>Audit <span class="tag">fixed price</span></h3><p>For anything beyond a small job, I map how the process works today, check your data and systems, and give you a written report: what's going wrong, why, and a prioritised plan with costs. It includes quick wins your team can do without me.</p></div></li>
+    <li><span class="num">03</span><div class="step-body"><h3>Proposal</h3><p>A written scope: what's included, what isn't, the timeline, the price, and how we'll both know the work is done.</p></div></li>
+    <li><span class="num">04</span><div class="step-body"><h3>Agreement and deposit</h3><p>We sign a short agreement and a statement of work for the project.</p>
+      <div class="gate"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--gate)"/><path d="M4.8 8.2l2.1 2.1 4.3-4.6" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gate)"/></svg><span><strong>Work starts</strong> when the deposit clears.</span></div></div></li>
+    <li><span class="num">05</span><div class="step-body"><h3>Build</h3><p>You get a short update every week: what's done, what's next, and anything I need from you. If you want something that isn't in the agreed scope, I'll send a change request with the cost and time impact before doing it.</p></div></li>
+    <li><span class="num">06</span><div class="step-body"><h3>Testing and acceptance</h3><p>We test the system against the criteria agreed in the proposal, including what happens when things go wrong. You sign off when it meets them.</p></div></li>
+    <li><span class="num">07</span><div class="step-body"><h3>Final payment and handover</h3><p>You get full documentation and a live walkthrough, so your team can run the system without depending on me.</p>
+      <div class="gate"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--gate)"/><path d="M4.8 8.2l2.1 2.1 4.3-4.6" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gate)"/></svg><span><strong>Admin access and ownership</strong> transfer to you once the final payment is received.</span></div></div></li>
+    <li><span class="num">08</span><div class="step-body"><h3>Warranty, then optional support</h3><p>For 30 days after acceptance, I fix anything that doesn't work as agreed, at no charge. After that, ongoing monitoring and maintenance is available as a monthly care plan. It's optional and never bundled in.</p></div></li>
+  </ol>
+</section>
+
+<section class="section" aria-labelledby="pay">
+  <span class="eyebrow">Pricing and payment</span>
+  <h2 id="pay">How pricing works</h2>
+  <p>You get a fixed price for a defined scope, not an open-ended hourly bill. The price is worked out from the actual work involved, the tools and specialists needed, and the level of uncertainty. Nigerian clients are quoted in naira and international clients in US dollars.</p>
+  <div class="sched" role="group" aria-label="Typical payment schedules">
+    <div class="sched-row">
+      <div class="sched-head"><span>Audit</span><span>paid upfront</span></div>
+      <div class="bar" aria-label="Audit: 100 percent upfront"><div class="seg s1" style="width:100%">100% before start</div></div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-head"><span>Smaller projects</span><span>two payments</span></div>
+      <div class="bar" aria-label="Smaller projects: 50 percent deposit, 50 percent on acceptance"><div class="seg s1" style="width:50%">50% deposit</div><div class="seg s3" style="width:50%">50% on acceptance</div></div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-head"><span>Larger projects</span><span>three payments</span></div>
+      <div class="bar" aria-label="Larger projects: 40 percent deposit, 30 percent at milestone, 30 percent on acceptance"><div class="seg s1" style="width:40%">40%</div><div class="seg s2" style="width:30%">30%</div><div class="seg s3" style="width:30%">30%</div></div>
+      <div class="legend"><span>40% deposit</span><span>30% at an agreed milestone</span><span>30% on acceptance</span></div>
+    </div>
+  </div>
+  <p class="muted">These are the usual schedules. Your proposal states the exact amounts, milestones and due dates.</p>
+  <ul class="plain">
+    <li><strong>Subscriptions are in your name.</strong> Tools the system runs on (CRM, automation platform, hosting, AI usage) are set up in your accounts and billed to you, so you own your setup from day one. I'll give you the expected monthly running cost before we start.</li>
+    <li><strong>Specialists are named.</strong> If a project needs a specialist, for example a security assessment, I bring in a qualified professional and tell you who does what. Their cost is part of the quote.</li>
+    <li><strong>No surprise costs.</strong> Anything outside the agreed scope is priced and approved in writing before work begins.</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="need">
+  <span class="eyebrow">Your part</span>
+  <h2 id="need">What I'll need from you</h2>
+  <ul class="plain">
+    <li>One person who can make decisions, and a technical contact if you have one.</li>
+    <li>Access to the systems involved, shared through each tool's own user invitations or a password manager. Please never send passwords by WhatsApp or email.</li>
+    <li>Your business rules: how things should work, what the exceptions are, who handles what.</li>
+    <li>Sample and real data where the work depends on it.</li>
+    <li>Feedback within a few working days when I ask for a decision or a test.</li>
+  </ul>
+  <p class="muted">Timelines depend on these. If access or decisions are delayed, the timeline moves by the same amount.</p>
+</section>
+
+<section class="section" aria-labelledby="after">
+  <span class="eyebrow">After handover</span>
+  <h2 id="after">Four kinds of requests</h2>
+  <p>When you ask for something after handover, it will be one of these. Knowing which one keeps things fair on both sides.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Request</th><th>What it means</th><th>How it's handled</th></tr></thead>
+      <tbody>
+        <tr><td>Bug</td><td>Something doesn't work the way we agreed</td><td>Free during the 30-day warranty. After that, covered by a care plan or billed</td></tr>
+        <tr><td>Change</td><td>You'd like it to work differently from what we agreed</td><td>Change request with cost and timing, approved before work</td></tr>
+        <tr><td>New feature</td><td>Something new the system doesn't do yet</td><td>Quoted as new work</td></tr>
+        <tr><td>Maintenance</td><td>Keeping it running: monitoring, platform updates, small adjustments</td><td>Monthly care plan, or billed as needed</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="data">
+  <span class="eyebrow">Your data</span>
+  <h2 id="data">How I handle your data and accounts</h2>
+  <ul class="plain">
+    <li>I work inside your accounts, not mine, and use only the access the work needs.</li>
+    <li>Your data is used only to deliver the agreed work. If a project sends data to an outside service, for example an AI model, I'll tell you which one before we use it.</li>
+    <li>I follow Nigeria's Data Protection Act (NDPA), and GDPR where it applies to you.</li>
+    <li>At the end of the project, my access is removed or transferred as we agree, and every account and credential is listed in your handover document.</li>
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="prep">
+  <span class="eyebrow">Before our first call</span>
+  <h2 id="prep">Ten questions worth thinking about</h2>
+  <p class="muted">You don't need written answers. Having a rough idea makes the first call far more useful.</p>
+  <div class="qbox">
+    <ol id="questions">
+      <li>What result do you want to improve, and why now?</li>
+      <li>Walk through the process from start to finish. What sets it off?</li>
+      <li>Who does each step, and how often does it happen?</li>
+      <li>Which tools do you use today: CRM, spreadsheets, WhatsApp, email, payments?</li>
+      <li>Where does work usually slow down or go wrong?</li>
+      <li>What happens when information is missing or something fails?</li>
+      <li>Does the process involve personal data or payments?</li>
+      <li>What would success look like, and how would we know?</li>
+      <li>Who makes the final decision on this project?</li>
+      <li>What timeline are you working to, and why?</li>
+    </ol>
+    <div class="row">
+      <button type="button" id="copyQ">Copy the questions</button>
+      <span class="status" id="copyStatus" role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-labelledby="contact">
+  <span class="eyebrow">Contact</span>
+  <h2 id="contact">Get in touch</h2>
+  <div class="contact-line"><span class="addr" id="email">contactmirakin@gmail.com</span><button type="button" class="ghost" id="copyEmail">Copy email</button><span class="status" id="emailStatus" role="status" aria-live="polite"></span></div>
+  <p>Portfolio and case studies: <a href="https://miracle-akintunde.framer.website/" target="_blank" rel="noopener">miracle-akintunde.framer.website</a></p>
+</section>
+
+<footer>This guide describes how I usually work. Your signed proposal and agreement take priority over anything on this page.</footer>
+
+</div>
+
+<script>
+(function(){
+  function copy(text, statusEl, target){
+    function done(msg){ statusEl.textContent = msg; setTimeout(function(){ statusEl.textContent=''; }, 2500); }
+    function fallback(){
+      try{ var r=document.createRange(); r.selectNodeContents(target); var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); done('Selected. Press Ctrl+C to copy'); }
+      catch(e){ done('Select the text to copy it'); }
+    }
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done('Copied'); }, fallback);
+      } else { fallback(); }
+    }catch(e){ fallback(); }
+  }
+  var qList = document.getElementById('questions');
+  document.getElementById('copyQ').addEventListener('click', function(){
+    var items = Array.prototype.map.call(qList.querySelectorAll('li'), function(li,i){ return (i+1)+'. '+li.textContent; });
+    copy('Questions to think about before our first call\n\n'+items.join('\n'), document.getElementById('copyStatus'), qList);
+  });
+  var email = document.getElementById('email');
+  document.getElementById('copyEmail').addEventListener('click', function(){
+    copy(email.textContent, document.getElementById('emailStatus'), email);
+  });
+})();
+</script>
+</body>
+</html>
