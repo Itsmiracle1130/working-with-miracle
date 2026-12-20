@@ -92,7 +92,34 @@ button.ghost{background:transparent;color:var(--accent)}
 .contact-line{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .addr{font-family:var(--mono);font-size:15px;user-select:all;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
 footer{font-size:14px;color:var(--muted)}
-@media (max-width:480px){body{font-size:16px}ol.steps li{grid-template-columns:32px 1fr}}
+/* small screens: phones, iPhone home-screen app, watches */
+body{padding-inline:clamp(12px,5vw,20px);padding-left:max(clamp(12px,5vw,20px),env(safe-area-inset-left));padding-right:max(clamp(12px,5vw,20px),env(safe-area-inset-right));padding-bottom:calc(64px + env(safe-area-inset-bottom));overflow-wrap:break-word;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button{min-height:44px}
+@media (max-width:600px){
+  .wrap{gap:44px}
+  .table-wrap{overflow:visible;border:0;background:transparent;display:flex;flex-direction:column;gap:12px}
+  table{min-width:0}
+  table,tbody,tr,td{display:block;width:100%}
+  thead{display:none}
+  tbody{display:flex;flex-direction:column;gap:12px}
+  tr{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 0}
+  td{border-bottom:0;padding:6px 16px}
+  td:first-child{white-space:normal;font-size:17px;padding-top:10px}
+  td[data-label]::before{content:attr(data-label);display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+}
+@media (max-width:480px){body{font-size:16px}ol.steps li{grid-template-columns:32px 1fr}.lede{font-size:17px}h2{font-size:23px}.sched,.qbox{padding:16px}}
+@media (max-width:300px){
+  body{padding-inline:10px;padding-block:24px 40px;font-size:15px}
+  .wrap{gap:36px}
+  h1{font-size:28px}h2{font-size:20px}h3{font-size:16px}.lede{font-size:16px}.who{font-size:15px}
+  ol.steps li{grid-template-columns:1fr;gap:4px;padding:14px 0}
+  .tag{margin-left:0;margin-top:4px;white-space:normal}
+  .sched,.qbox{padding:12px}
+  .seg{font-size:11px;padding-inline:2px}
+  td{padding:6px 12px}
+  .row button{width:100%}
+  .addr{font-size:13px;overflow-wrap:anywhere}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -172,10 +199,10 @@ footer{font-size:14px;color:var(--muted)}
     <table>
       <thead><tr><th>Request</th><th>What it means</th><th>How it's handled</th></tr></thead>
       <tbody>
-        <tr><td>Bug</td><td>Something doesn't work the way we agreed</td><td>Free during the 30-day warranty. After that, covered by a care plan or billed</td></tr>
-        <tr><td>Change</td><td>You'd like it to work differently from what we agreed</td><td>Change request with cost and timing, approved before work</td></tr>
-        <tr><td>New feature</td><td>Something new the system doesn't do yet</td><td>Quoted as new work</td></tr>
-        <tr><td>Maintenance</td><td>Keeping it running: monitoring, platform updates, small adjustments</td><td>Monthly care plan, or billed as needed</td></tr>
+        <tr><td>Bug</td><td data-label="What it means">Something doesn't work the way we agreed</td><td data-label="How it's handled">Free during the 30-day warranty. After that, covered by a care plan or billed</td></tr>
+        <tr><td>Change</td><td data-label="What it means">You'd like it to work differently from what we agreed</td><td data-label="How it's handled">Change request with cost and timing, approved before work</td></tr>
+        <tr><td>New feature</td><td data-label="What it means">Something new the system doesn't do yet</td><td data-label="How it's handled">Quoted as new work</td></tr>
+        <tr><td>Maintenance</td><td data-label="What it means">Keeping it running: monitoring, platform updates, small adjustments</td><td data-label="How it's handled">Monthly care plan, or billed as needed</td></tr>
       </tbody>
     </table>
   </div>
